@@ -1,5 +1,5 @@
 ### EX7 Implementation of Link Analysis using HITS Algorithm
-### DATE: 
+### DATE: 11/12/2026
 ### AIM: To implement Link Analysis using HITS Algorithm in Python.
 ### Description:
 <div align = "justify">
@@ -93,5 +93,11 @@ plt.show()
 ```
 
 ### Output:
+<img width="556" height="132" alt="image" src="https://github.com/user-attachments/assets/f3b13a14-2cb7-4c0b-87f8-f8b5694355ef" />
+
+<img width="838" height="627" alt="image" src="https://github.com/user-attachments/assets/288a943e-1a22-4acd-9f14-99e22503e408" />
+
 
 ### Result:
+Therefore, Link Analysis using HITS Algorithm in Python is implemented and executed successfully.
+
